@@ -1,0 +1,17 @@
+.Understand the difference between block-level and inline elements. Practice examples with <div>, <p> (block) and <span>, <a> (inline)?
+
+
+ANSWER : BLOCK - LEVEL ELEMENTS:
+                      
+                     A block-level element in HTML is an element that starts on a new line and uses the full width of the page.
+   
+                        EX: <div>,<p>,<h1> to <h6>,<section>,<article>,<header>,<footer>,<nav>,<ul>,<ol>,<li>.
+
+                   
+                   INLINE ELEMENTS;
+
+                         In HTML, an inline element is an element that does not start on a new line. It only takes the space needed and
+                            stays in the same line with other elements.Inline elements appear side by side in the same line. They do not
+                             break the line like block elements.
+
+                          EX: <span>,<a>,<b>,<i>,<strong>,<em>,<img>
